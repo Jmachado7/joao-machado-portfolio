@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>João Machado</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+
+<!-- ══ CURSOR ══ -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- ══ PRELOADER ══ -->
+<!--<div id="preloader">
+  <span class="loader-text">Carregando portfólio...</span>
+  <div class="loader-bar"><div class="loader-fill" id="loader-fill"></div></div>
+</div>-->
+
+<!-- ══ HEADER ══ -->
+<header id="header">
+  <a href="#hero" class="logo">dev<span>.</span>João Machado</a>
+  <nav id="nav">
+    <a href="#sobre"      class="nav-link">Sobre</a>
+    <a href="#habilidades" class="nav-link">Habilidades</a>
+    <a href="#formacao"   class="nav-link">Formação</a>
+    <a href="#projetos"   class="nav-link">Projetos</a>
+    <a href="#social"     class="nav-link">Contato</a>
+    <a href="contato.html" class="btn-cta">Fale comigo</a>
+  </nav>
+</header>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-particles"><canvas id="particles-canvas"></canvas></div>
+  <div class="hero-glow"></div>
+
+  <div class="hero-grid">
+    <div>
+      <div class="hero-tag">
+        <span class="tag-dot"></span>
+        Disponível para projetos
+      </div>
+      <h1 class="hero-name">
+        Olá, eu sou<br>
+        <!-- ✏️ Coloque seu nome -->
+        <span class="highlight">João Machado</span>
+      </h1>
+      <p class="hero-role" id="hero-role"><span class="cursor-blink"></span></p>
+      <p class="hero-desc">
+        Desenvolvedor especialista em criar soluções elegantes e funcionais. Especialista em desenvolvimento web, transformando ideias em código limpo e eficiente.
+      </p>
+      </p>
+      <div class="hero-ctas">
+        <a href="#projetos" class="btn-primary">Ver projetos</a>
+        <a href="contato.html" class="btn-outline">Baixar currículo</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num" data-target="1"><span>0</span>+</div>
+          <div class="stat-label">Anos de experiência</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-target="15"><span>0</span>+</div>
+          <div class="stat-label">Projetos concluídos</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-target="5"><span>0</span></div>
+          <div class="stat-label">Tecnologias dominadas</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap">
+      <div class="photo-outer">
+        <div class="photo-ring"></div>
+        <div class="photo-frame" id="photo-frame">
+          <!-- ✏️ Para usar sua foto: remova o comentário abaixo e salve foto.png na pasta html/ -->
+           <img src="/assets/joão.PNG" alt="Minha foto"> 
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="24" r="14" stroke="#8C8C88" stroke-width="1.5"/>
+              <path d="M8 58c0-13.255 10.745-24 24-24s24 10.745 24 24" stroke="#8C8C88" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span>Insira <code>foto.png</code></span>
+          </div>
+        </div>
+        <div class="photo-badge">
+          <!-- ✏️ Ajuste o número de anos -->
+          <strong>1+</strong>
+          <span>anos de código</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-arrow"></div>
+    <span>Role para explorar</span>
+  </div>
+</section>
+
+<!-- ══ SOBRE ══ -->
+<section id="sobre">
+  <div class="max-w">
+    <div class="sobre-grid">
+      <div class="reveal">
+        <div class="sec-header">
+          <span class="sec-tag">Sobre mim</span>
+          <h2 class="sec-title">Quem sou<br>e o que faço</h2>
+        </div>
+        <!-- ✏️ Sua apresentação -->
+        <p>Sou João Machado, desenvolvedor web focado na criação de sites profissionais que unem inovação, desempenho e funcionalidade. Acredito que um bom projeto vai além da estética: ele precisa ser intuitivo, eficiente e entregar uma experiência real para o usuário.
+
+Trabalho com uma abordagem que combina design estratégico e código limpo, buscando sempre desenvolver soluções modernas, responsivas e alinhadas às necessidades de cada cliente. Estou constantemente me atualizando para acompanhar as tendências do mercado e aplicar as melhores práticas no desenvolvimento web.
+
+Para mim, cada projeto é único. Por isso, procuro entender a fundo cada demanda, transformando ideias em soluções digitais sólidas, funcionais e visualmente marcantes, sempre com foco em qualidade e resultados.</p>
+      </div>
+
+      <div class="reveal reveal-delay-1">
+        <p class="langs-label">Linguagens e tecnologias</p>
+        <div id="lang-bars">
+          <div class="lang-row">
+            <div class="lang-meta"><span class="lang-name">Python</span><span class="lang-pct">90%</span></div>
+            <div class="bar-bg"><div class="bar-fill" data-width="90"></div></div>
+          </div>
+          <div class="lang-row">
+            <div class="lang-meta"><span class="lang-name">HTML</span><span class="lang-pct">95%</span></div>
+            <div class="bar-bg"><div class="bar-fill" data-width="95"></div></div>
+          </div>
+          <div class="lang-row">
+            <div class="lang-meta"><span class="lang-name">CSS</span><span class="lang-pct">95%</span></div>
+            <div class="bar-bg"><div class="bar-fill" data-width="95"></div></div>
+          </div>
+          <div class="lang-row">
+            <div class="lang-meta"><span class="lang-name">JavaScript</span><span class="lang-pct">85%</span></div>
+            <div class="bar-bg"><div class="bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="lang-row">
+            <div class="lang-meta"><span class="lang-name">MySQL</span><span class="lang-pct">85%</span></div>
+            <div class="bar-bg"><div class="bar-fill" data-width="85"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HABILIDADES ══ -->
+<section id="habilidades">
+  <div class="max-w">
+    <div class="reveal sec-header">
+      <span class="sec-tag">Competências</span>
+      <h2 class="sec-title">Habilidades e<br>conhecimentos</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <h3>Desenvolvimento Web</h3>
+        <p>Criação de interfaces modernas, responsivas e acessíveis com foco em performance e experiência do usuário.</p>
+        <div class="skill-tags"><span class="stag">HTML5</span><span class="stag">CSS3</span><span class="stag">Responsivo</span></div>
+      </div>
+      <div class="skill-card reveal reveal-delay-1">
+        <h3>JavaScript</h3>
+        <p>Desenvolvimento de interatividade, manipulação do DOM, eventos e lógica front-end com JavaScript moderno.</p>
+        <div class="skill-tags"><span class="stag">ES6+</span><span class="stag">DOM</span><span class="stag">APIs</span></div>
+      </div>
+      <div class="skill-card reveal reveal-delay-2">
+        <h3>Python</h3>
+        <p>Scripts de automação, análise de dados e desenvolvimento de aplicações com Python para diversas finalidades.</p>
+        <div class="skill-tags"><span class="stag">Python 3</span><span class="stag">Automação</span><span class="stag">Scripts</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h3>Banco de Dados</h3>
+        <p>Modelagem, criação e otimização de bancos de dados relacionais com foco em performance e integridade.</p>
+        <div class="skill-tags"><span class="stag">MySQL</span><span class="stag">SQL</span><span class="stag">Modelagem</span></div>
+      </div>
+      <div class="skill-card reveal reveal-delay-1">
+        <h3>Ferramentas</h3>
+        <p>Uso de ferramentas de controle de versão e ambientes de desenvolvimento para maior produtividade.</p>
+        <div class="skill-tags"><span class="stag">Git</span><span class="stag">GitHub</span><span class="stag">VS Code</span></div>
+      </div>
+      <div class="skill-card reveal reveal-delay-2">
+        <h3>Soft Skills</h3>
+        <p>Resolução de problemas, trabalho em equipe, comunicação clara e capacidade de aprendizado contínuo.</p>
+        <div class="skill-tags"><span class="stag">Proatividade</span><span class="stag">Equipe</span><span class="stag">Foco</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FORMAÇÃO ══ -->
+<section id="formacao">
+  <div class="max-w">
+    <div class="reveal sec-header">
+      <span class="sec-tag">Trajetória</span>
+      <h2 class="sec-title">Formação e<br>experiência</h2>
+    </div>
+    <div class="form-cols">
+      <div class="reveal">
+        <p class="col-label">🎓 Formação acadêmica</p>
+        <div class="timeline">
+          <!-- ✏️ Edite suas formações -->
+          <div class="tl-item">
+            <p class="tl-year">2026 – Atual</p>
+            <h3 class="tl-title">Técnico em Desenvolvimento de Sistemas</h3>
+            <p class="tl-inst">SENAI</p>
+            <p class="tl-desc">Técnico em Desenvolvimento de Sistemas pelo SENAI-SP</p>
+          </div>
+        </div>
+      </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROJETOS ══ -->
+<section id="projetos">
+  <div class="max-w">
+    <div class="reveal sec-header">
+      <span class="sec-tag">Portfólio</span>
+      <h2 class="sec-title">Projetos em<br>destaque</h2>
+    </div>
+
+   <!-- <div class="proj-filters reveal">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="python">Python</button>
+      <button class="filter-btn" data-filter="js">JavaScript</button>
+      <button class="filter-btn" data-filter="banco">Banco de Dados</button>
+    </div>-->
+
+    <div class="projects-grid" id="projects-grid">
+      <!-- ✏️ Para cada projeto troque data-cat pela categoria: web | python | js | banco -->
+      <!-- ✏️ Para imagem real: substitua .proj-placeholder por <img src="../images/proj1.png" class="proj-img"> -->
+
+       <img src="/assets/loja-roupas.png" width="100%" height="200px" alt="Projeto 1" class="project-img">
+        </div>
+        <div class="proj-body">
+          <span class="proj-badge">Web</span>
+          <h3 class="proj-title">Site da loja de roupas JK</h3>
+          <p class="proj-desc">Site de roupas com foco em apresentar produtos de forma clara, moderna e organizada. O projeto valoriza um design atrativo, navegação intuitiva e responsividade, proporcionando uma boa experiência ao usuário em diferentes dispositivos.</p>
+          <a href="#" class="proj-link">Ver projeto</a>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SOCIAL ══ -->
+<section id="social">
+  <div class="max-w">
+    <div class="reveal" style="text-align:center">
+      <span class="sec-tag">Conecte-se</span>
+      <h2 class="sec-title">Minhas redes sociais</h2>
+      <p class="social-sub">Fique à vontade para me seguir e entrar em contato.</p>
+    </div>
+    <div class="social-grid reveal">
+      <!-- ✏️ Substitua os href pelos seus links reais -->
+     <!-- <a href="https://linkedin.com/in/seu-usuario" class="soc-link" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>-->
+      <a href="https://github.com/Jmachado7" class="soc-link" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        GitHub
+      </a>
+      <a href="https://www.instagram.com/joao.machado77/" class="soc-link" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        Instagram
+      </a>
+      <a href="https://wa.me/qr/WF43GKVTEQ5UL1" class="soc-link" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.7.44 3.296 1.21 4.687L2 22l5.478-1.188A9.947 9.947 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+        WhatsApp
+      </a>
+      <!--<a href="mailto:seu@email.com" class="soc-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        E-mail-->
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <!-- ✏️ Seu nome -->
+  <p>Desenvolvido por <strong>João Machado</strong> · Todos os direitos reservados &copy; <span id="ano"></span></p>
+</footer>
+
+<script src="../js/index.js"></script>
+</body>
+</html>

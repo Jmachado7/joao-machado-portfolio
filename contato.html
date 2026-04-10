@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato & Currículo</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/contato.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <a href="index.html" class="logo">dev<span>.</span>João Machado</a>
+  <nav>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#projetos">Projetos</a>
+    <a href="index.html#social">Redes</a>
+    <a href="index.html" class="btn-back">← Voltar</a>
+  </nav>
+</header>
+
+<!-- ══ MAIN ══ -->
+<main>
+  <div class="page-header reveal">
+    <span class="sec-tag">Vamos conversar</span>
+    <h1 class="page-title">Contato &amp; Currículo</h1>
+    <p class="page-sub">Envie uma mensagem ou baixe meu currículo em PDF.</p>
+  </div>
+
+  <div class="contact-grid">
+
+    <!-- FORMULÁRIO -->
+    <div class="card reveal">
+      <h2 class="card-title">Envie uma mensagem</h2>
+      <p class="card-sub">Preencha os campos abaixo. Responderei em breve!</p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-nome">Nome *</label>
+            <input type="text" id="f-nome" placeholder="Seu nome" autocomplete="given-name">
+            <div class="field-error" id="err-nome">Por favor, informe seu nome.</div>
+          </div>
+          <div class="form-group">
+            <label for="f-email">E-mail *</label>
+            <input type="email" id="f-email" placeholder="seu@email.com" autocomplete="email">
+            <div class="field-error" id="err-email">E-mail inválido ou vazio.</div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="f-assunto">Assunto *</label>
+          <input type="text" id="f-assunto" placeholder="Do que se trata?">
+          <div class="field-error" id="err-assunto">Por favor, informe o assunto.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="f-msg">Mensagem *</label>
+          <textarea id="f-msg" placeholder="Escreva sua mensagem..." maxlength="600"></textarea>
+          <div class="char-counter"><span id="char-count">0</span> / 600</div>
+          <div class="field-error" id="err-msg">A mensagem precisa ter ao menos 10 caracteres.</div>
+        </div>
+
+        <button type="submit" class="btn-send" id="btn-send">
+          <span id="btn-text">Enviar mensagem</span>
+          <div class="send-spinner" id="send-spinner"></div>
+        </button>
+        <p class="form-note">Seus dados são usados apenas para responder ao contato.</p>
+      </form>
+
+      <div class="form-success" id="form-success">
+        <div class="check-circle">✓</div>
+        <h3>Mensagem enviada!</h3>
+        <p>Obrigado pelo contato. Responderei em breve.</p>
+        <button class="btn-reset" id="btn-reset">Enviar outra mensagem</button>
+      </div>
+    </div>
+
+    <!-- COLUNA DIREITA -->
+    <div class="side-col">
+
+      <!-- CURRÍCULO -->
+      <div class="cv-card reveal">
+        <div class="cv-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7B8CDE" stroke-width="1.8">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+            <polyline points="10 9 9 9 8 9"/>
+          </svg>
+        </div>
+        <h2 class="cv-title">Currículo Virtual</h2>
+        <p class="cv-sub">Baixe meu currículo completo em PDF com experiências, formações e habilidades.</p>
+        <!--
+          ✏️ INSTRUÇÃO:
+          Coloque o arquivo curriculo.pdf dentro da pasta html/.
+          O botão abaixo faz o download automaticamente ao clicar.
+        -->
+        <a href="curriculo.pdf" download="curriculo.pdf" class="btn-download" id="btn-cv">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Baixar Currículo em PDF
+        </a>
+        <p class="cv-format">Formato PDF · Atualizado em 2025</p>
+      </div>
+
+      <!-- INFORMAÇÕES -->
+      <div class="card reveal">
+        <h2 class="card-title" style="margin-bottom:1rem">Informações de contato</h2>
+        <div class="avail-badge">
+          <span class="avail-dot"></span>
+          Disponível para novos projetos
+        </div>
+        <div class="info-list">
+          <div class="info-item">
+            <div class="info-ico">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7B8CDE" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="info-text">
+              <strong>E-mail</strong>
+              <!-- ✏️ Seu e-mail -->
+              <a href="mailto:joaoamsousa09@gmail.com">joaoamsousa09@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-ico">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7B8CDE" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.1 6.1l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="info-text">
+              <strong>Telefone / WhatsApp</strong>
+              <!-- ✏️ Seu número -->
+              <a href="https://wa.me/5511932663632" target="_blank">(11) 93266-3632</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-ico">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7B8CDE" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="info-text">
+              <strong>Localização</strong>
+              <!-- ✏️ Sua cidade -->
+              <span>Cajamar, SP — Brasil</span>
+            </div>
+          </div>
+          <!--<div class="info-item">
+            <div class="info-ico">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#7B8CDE"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div class="info-text">
+              <strong>LinkedIn</strong>
+              <a href="https://linkedin.com/in/seu-usuario" target="_blank">linkedin.com/in/seu-usuario</a>
+            </div-->
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <!-- ✏️ Seu nome -->
+  <p>Desenvolvido por <strong>João Machado</strong> · Todos os direitos reservados &copy; <span id="ano"></span></p>
+</footer>
+
+<script src="../js/contato.js"></script>
+</body>
+</html>
